@@ -1,0 +1,16 @@
+# Ignora i file temporanei di Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Ignora i dati grezzi pesanti (se > 100MB)
+data/raw/
+
+# Ignora le chiavi API o file di configurazione segreti
+.env
+api_keys.py
+
+# Ignora file di sistema
+.DS_Store
+Thumbs.db
+data/
